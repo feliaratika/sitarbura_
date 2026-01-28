@@ -518,7 +518,7 @@ var Abstract = new ol.control.Control({
 
         var linkElement = document.createElement('a');
 
-        if (156 > 240) {
+        if (166 > 240) {
             linkElement.setAttribute("onmouseenter", "showAbstract()");
             linkElement.setAttribute("onmouseleave", "hideAbstract()");
             linkElement.innerHTML = 'i';
@@ -532,13 +532,13 @@ var Abstract = new ol.control.Control({
             window.showAbstract = function() {
                 linkElement.classList.remove("project-abstract");
                 linkElement.classList.add("project-abstract-uncollapsed");
-                linkElement.innerHTML = 'Peta Pola Ruang<br />Berdasarkan Peraturan Daerah Provinsi NTB Nomor 5 Tahun 2024<br />tentang<br />Rencana Tata Ruang Wilayah Provinsi Nusa Tenggara Barat<br />Tahun 2024-2044';
+                linkElement.innerHTML = 'Informasi Peta Pola Ruang<br />Berdasarkan Peraturan Daerah Provinsi NTB Nomor 5 Tahun 2024<br />tentang<br />Rencana Tata Ruang Wilayah Provinsi Nusa Tenggara Barat<br />Tahun 2024-2044';
             }
 
             hideAbstract();
         } else {
             linkElement.classList.add("project-abstract-uncollapsed");
-            linkElement.innerHTML = 'Peta Pola Ruang<br />Berdasarkan Peraturan Daerah Provinsi NTB Nomor 5 Tahun 2024<br />tentang<br />Rencana Tata Ruang Wilayah Provinsi Nusa Tenggara Barat<br />Tahun 2024-2044';
+            linkElement.innerHTML = 'Informasi Peta Pola Ruang<br />Berdasarkan Peraturan Daerah Provinsi NTB Nomor 5 Tahun 2024<br />tentang<br />Rencana Tata Ruang Wilayah Provinsi Nusa Tenggara Barat<br />Tahun 2024-2044';
         }
 
         titleElement.appendChild(linkElement);
